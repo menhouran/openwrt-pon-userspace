@@ -31,6 +31,7 @@ define Build/Prepare
 	mkdir -p $(PKG_BUILD_DIR)
 	$(CP) ./src/Cargo.toml ./src/Cargo.lock ./src/LICENSE $(PKG_BUILD_DIR)/
 	$(CP) ./src/src $(PKG_BUILD_DIR)/
+	$(CP) ./src/.cargo ./src/vendor $(PKG_BUILD_DIR)/
 endef
 
 define Package/airoha-pond/install
